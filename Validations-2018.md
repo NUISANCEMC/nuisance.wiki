@@ -7,12 +7,16 @@
 * Expect some differences from fixes/changes to signal definitions (e.g. MINERvA CC1pi+ after Patrick found that the cut was on GENIE W, not true W, eurgh). **Should understand all of these**
 
 ### Generators:
-* GENIE 2.12.10 (with Default and probably some "latest models" version)
-* GENIE 2.8.6 (or something MINERvA/T2K production like?)
-* NuWro (16.01 for v1 validations? 18.01 for latest?)
-* NEUT 5.4.0 (Next T2K production. Run with identical settings)
-* NEUT 5.3.6 (The latest NEUT version we ran with in v1 validations)
-* NEUT 5.3.3 (really? This is old and deprecated)
+* GENIE 
+ * 2.12.10 (with Default and probably some "latest models" version)
+ * 2.8.6 (or something MINERvA/T2K production like?)
+* NuWro 
+ * 16.01 for v1 validations?
+ * 18.01 for latest?)
+* NEUT 
+ * 5.4.0 (Next T2K production. Run with identical settings)
+ * 5.3.6 (The latest NEUT version we ran with in v1 validations)
+ * NEUT 5.3.3 (really? This is old and deprecated)
 
 ### Person allocation:
 * Callum: GENIE
