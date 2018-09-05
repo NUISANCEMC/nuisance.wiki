@@ -8,15 +8,15 @@
 
 ### Generators:
 1. GENIE 
-  * 2.12.10 (with Default and probably some "latest models" version)
+   * 2.12.10 (with Default and probably some "latest models" version)
    * 2.8.6 (or something MINERvA/T2K production like?)
 2. NuWro 
- * 16.01 for v1 validations?
- * 18.01 for latest?)
+   * 16.01 for v1 validations?
+   * 18.01 for latest?)
 3. NEUT 
- * 5.4.0 (Next T2K production. Run with identical settings)
- * 5.3.6 (The latest NEUT version we ran with in v1 validations)
- * NEUT 5.3.3 (really? This is old and deprecated)
+   * 5.4.0 (Next T2K production. Run with identical settings)
+   * 5.3.6 (The latest NEUT version we ran with in v1 validations)
+   * NEUT 5.3.3 (really? This is old and deprecated)
 
 ### Person allocation:
 * Callum: GENIE
