@@ -1,5 +1,7 @@
 # Landing page for the 2018 validations of NUISANCE v2 and v3
 
+## Nothing fixed in stone (or even brittle sand): edit freely!
+
 ### Roadmap:
 * Use same generators as in v1; validate against uploaded root file
 * Expect some differences from fixes/changes to signal definitions (e.g. MINERvA CC1pi+ after Patrick found that the cut was on GENIE W, not true W, eurgh). **Should understand all of these**
@@ -11,6 +13,11 @@
 * NEUT 5.4.0 (Next T2K production. Run with identical settings)
 * NEUT 5.3.6 (The latest NEUT version we ran with in v1 validations)
 * NEUT 5.3.3 (really? This is old and deprecated)
+
+### Person allocation:
+* Callum: GENIE
+* Luke: NuWro
+* Clarence: NEUT and GENIE
 
 ### Statistics:
 * Run at least 2M inclusive events
