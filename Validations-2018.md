@@ -8,7 +8,7 @@
 
 ### Generators:
 1. GENIE 
-   * 2.12.10 (with Default and probably some "latest models" version)
+  * 2.12.10 (with Default and probably some "latest models" version)
    * 2.8.6 (or something MINERvA/T2K production like?)
 2. NuWro 
  * 16.01 for v1 validations?
