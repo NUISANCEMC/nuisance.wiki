@@ -1,12 +1,12 @@
 # Area to collect missing and broken NUISANCE distributions
 ## Missing distributions
 ### MINERvA LE
-MINERvA CC1pi- anti-neutrino [arxiv](https://arxiv.org/abs/1906.08300)
-MINERvA CC0pi transverse imbalance STV extension [arxiv](https://arxiv.org/pdf/1910.08658.pdf)
-MINERvA CC1pi0 STV [arxiv](https://arxiv.org/pdf/2002.05812.pdf)
-MINERvA CCinc [arxiv](https://arxiv.org/pdf/2002.12496.pdf)
+* MINERvA CC1pi- anti-neutrino [arxiv](https://arxiv.org/abs/1906.08300)
+* MINERvA CC0pi transverse imbalance STV extension [arxiv](https://arxiv.org/pdf/1910.08658.pdf)
+* MINERvA CC1pi0 STV [arxiv](https://arxiv.org/pdf/2002.05812.pdf)
+* MINERvA CCinc [arxiv](https://arxiv.org/pdf/2002.12496.pdf)
 ### MINERvA ME
-MINERvA CC0pi Medium Energy (6 GeV) [arxiv](https://arxiv.org/pdf/1912.09890.pdf)
+* MINERvA CC0pi Medium Energy (6 GeV) [arxiv](https://arxiv.org/pdf/1912.09890.pdf)
 
 ### T2K
 
