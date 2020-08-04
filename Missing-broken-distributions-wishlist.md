@@ -1,5 +1,4 @@
-# Area to collect missing and broken NUISANCE distributions
-## Missing distributions
+# Missing distributions
 ### MINERvA LE
 * MINERvA CC1pi- anti-neutrino [arxiv](https://arxiv.org/abs/1906.08300)
 * MINERvA CC0pi transverse imbalance STV extension [arxiv](https://arxiv.org/pdf/1910.08658.pdf)
@@ -16,4 +15,4 @@
 * ArgoNeuT NC1pi0 [arxiv](https://arxiv.org/abs/1511.00941)
 * ArgoNeuT CC coherent [arxiv](https://arxiv.org/abs/1408.0598)
 
-## Broken distributions
+# Broken distributions
