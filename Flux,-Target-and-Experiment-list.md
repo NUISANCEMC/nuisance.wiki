@@ -15,6 +15,6 @@ Fluxes are linked when there is an obvious flux release. Otherwise, consult the 
 | K2K | numu | H2O |
 | MiniBooNE | [numu](https://www-boone.fnal.gov/for_physicists/data_release/flux/pospolarity_fluxes.dat), [numub](https://www-boone.fnal.gov/for_physicists/data_release/flux/negpolarity_fluxes.dat) | CH2.08 |
 | MicroBooNE | numu | Ar40 |
-| MINERvA | numu, numub | CH (other nuclear targets?) |
-| SciBooNE | numu | CH (?) |
+| MINERvA | [numu](https://minerva.fnal.gov/numi-flux-prediction-data-release/), [numub](https://minerva.fnal.gov/numi-flux-prediction-data-release/) | CH (other nuclear targets?) |
+| SciBooNE | [numu](https://www-sciboone.fnal.gov/data_release/flux/) | CH (?) |
 | T2K | numu, numub | CH, H2O |
