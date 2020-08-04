@@ -1,4 +1,3 @@
-# A summary of the experiments, fluxes and targets for each measurement
 
 ## Experiment list
 This is an extension and update on the [old experiment table](https://nuisance.hepforge.org/trac/wiki/ExperimentList).
