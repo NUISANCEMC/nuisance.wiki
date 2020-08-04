@@ -10,4 +10,8 @@
 
 ### T2K
 
+### ArgoNeuT (uses MINERvA flux)
+* ArgoNeuT CCinc nue, nueb [arxiv](https://arxiv.org/pdf/2004.01956.pdf)
+* ArgoNeuT CC1pi+, CC1pi- [arxiv](https://arxiv.org/abs/1804.10294) *warning SIGNAL MODEL DEPENDENCY*
+
 ## Broken distributions
