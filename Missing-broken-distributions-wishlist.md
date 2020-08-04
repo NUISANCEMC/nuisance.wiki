@@ -8,6 +8,9 @@
 * MINERvA CC0pi Medium Energy (6 GeV) [arxiv](https://arxiv.org/pdf/1912.09890.pdf)
 
 ### T2K
+* T2K H2O (P0D) anti-numu CC0pi [arxiv](https://arxiv.org/abs/1908.10249)
+* T2K H2O (P0D) numu CC0pi [arxiv](https://arxiv.org/abs/1708.06771)
+* T2K CH and others (INGRID) [arxiv](https://arxiv.org/abs/1904.09611)
 
 ### ArgoNeuT (careful about the flux!)
 * ArgoNeuT CCinc nue, nueb [arxiv](https://arxiv.org/pdf/2004.01956.pdf)
