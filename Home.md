@@ -1,1 +1,1 @@
-For the wiki, please refer to our [hepforge page](https://nuisance.hepforge.org) and the [related wiki](https://nuisance.hepforge.org/trac/wiki).
+Please refer to our [hepforge page](https://nuisance.hepforge.org) and the [related wiki](https://nuisance.hepforge.org/trac/wiki).
